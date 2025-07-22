@@ -1,0 +1,131 @@
+.feature-section {
+    margin-bottom: 40px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .feature-section h3 {
+    margin-bottom: 15px;
+    color: #007bff;
+    font-weight: 700;
+  }
+  
+  .feature-section form {
+    display: inline-block;
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  .feature-section input[type="email"],
+  .feature-section textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1.8px solid #ccc;
+    font-size: 15px;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+  }
+  
+  .feature-section input[type="email"]:focus,
+  .feature-section textarea:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  .feature-section button {
+    padding: 12px 30px;
+    font-size: 16px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .feature-section button:hover {
+    background-color: #0056b3;
+  }
+  /* Reset some default styling */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+  }
+  
+  /* Container for all content */
+  .container {
+    max-width: 480px;
+    margin: 50px auto 100px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  /* Main page title */
+  h1 {
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: #007bff;
+  }
+  
+  /* Each form section */
+  .feature-section {
+    margin-bottom: 50px;
+    text-align: left;
+  }
+  
+  /* Section headings */
+  .feature-section h2 {
+    margin-bottom: 20px;
+    color: #222;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  /* Input fields and textarea styling */
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+    resize: vertical;
+  }
+  
+  /* Focus styles */
+  input[type="email"]:focus,
+  textarea:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  /* Buttons styling */
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Hover effect for buttons */
+  button:hover {
+    background-color: #0056b3;
+  }
+  

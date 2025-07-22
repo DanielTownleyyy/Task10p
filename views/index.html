@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DEV@Deakin Email Features</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>DEV@Deakin Email Features</h1>
+
+    <!-- Daily Insider Subscription -->
+    <section class="feature-section">
+      <h2>Sign up for our daily insider</h2>
+      <form action="/send-email" method="POST">
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          autocomplete="email"
+        />
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- Password Reset -->
+    <section class="feature-section">
+      <h2>Password Reset</h2>
+      <form action="/send-password-reset" method="POST">
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          autocomplete="email"
+        />
+        <button type="submit">Send Password Reset Link</button>
+      </form>
+    </section>
+
+    <!-- In-App Notifications -->
+    <section class="feature-section">
+      <h2>In-App Notifications</h2>
+      <form action="/send-in-app-notification" method="POST">
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          autocomplete="email"
+        />
+        <textarea
+          name="message"
+          placeholder="Enter notification message"
+          rows="3"
+          required
+        ></textarea>
+        <button type="submit">Send Notification</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
+
